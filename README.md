@@ -4,6 +4,30 @@ This project is a small WebSocket server written directly with Node.js core modu
 
 The code is now split into small modules. [server.js](server.js) is only the entrypoint, and the real logic lives under [src/](src/). This README explains the structure in simple English, block by block, and shows why each part exists.
 
+## How can you test it
+
+1. Install locally
+
+```bash
+git clone https://github.com/Dutta2005/build-custom-websocket.git
+cd build-custom-websocket/
+```
+
+2. Now to run it, do the following
+
+- run it
+
+```bash
+node server.js
+```
+
+- connect ws client (you need to install `wscat` to start this)
+
+```bash
+# npm install -g wscat
+wscat -c ws://localhost:8080
+```
+
 ## What This Server Does
 
 The server:
